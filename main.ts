@@ -28,12 +28,12 @@ for (let index = 0; index < 10; index++) {
     endTime = input.runningTime()
     reaction = endTime - startTime
     reaktionTimes.push(reaction)
-    if (reaktionTimes < 300) {
+    if (reaction < 30) {
         points = 10
-    } else if (reaktionTimes < 600) {
+    } else if (reaction < 60) {
         points = 7
-    } else if (reaktionTimes < 900) {
-        points = 50
+    } else if (reaction < 90) {
+        points = 5
     } else {
         points = 2
     }
